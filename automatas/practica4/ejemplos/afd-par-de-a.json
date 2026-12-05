@@ -1,0 +1,45 @@
+{
+  "tipo": "AFD",
+  "alfabeto": [
+    "a",
+    "b"
+  ],
+  "estados": [
+    "p",
+    "i"
+  ],
+  "inicial": "p",
+  "aceptacion": [
+    "p"
+  ],
+  "transiciones": [
+    {
+      "desde": "p",
+      "lee": "a",
+      "hacia": [
+        "i"
+      ]
+    },
+    {
+      "desde": "p",
+      "lee": "b",
+      "hacia": [
+        "p"
+      ]
+    },
+    {
+      "desde": "i",
+      "lee": "a",
+      "hacia": [
+        "p"
+      ]
+    },
+    {
+      "desde": "i",
+      "lee": "b",
+      "hacia": [
+        "i"
+      ]
+    }
+  ]
+}
