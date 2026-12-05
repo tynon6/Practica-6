@@ -1,0 +1,20 @@
+# Entornos virtuales y cache de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Salidas que el programa vuelve a generar (informes, exportaciones)
+salidas/
+
+# Compilacion de la aplicacion movil (flet build)
+build/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Los .jff NO se excluyen: forman parte del entregable.
