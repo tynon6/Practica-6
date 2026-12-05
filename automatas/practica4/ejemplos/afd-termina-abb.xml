@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<automata tipo="AFD">
+  <alfabeto>
+    <simbolo>a</simbolo>
+    <simbolo>b</simbolo>
+  </alfabeto>
+  <estados>
+    <estado nombre="M0" inicial="true" />
+    <estado nombre="M1" />
+    <estado nombre="M2" />
+    <estado nombre="M3" aceptacion="true" />
+  </estados>
+  <transiciones>
+    <transicion desde="M0" lee="a" hacia="M1" />
+    <transicion desde="M0" lee="b" hacia="M0" />
+    <transicion desde="M1" lee="a" hacia="M1" />
+    <transicion desde="M1" lee="b" hacia="M2" />
+    <transicion desde="M2" lee="a" hacia="M1" />
+    <transicion desde="M2" lee="b" hacia="M3" />
+    <transicion desde="M3" lee="a" hacia="M1" />
+    <transicion desde="M3" lee="b" hacia="M0" />
+  </transiciones>
+</automata>

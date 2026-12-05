@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<automata tipo="AFND-lambda">
+  <alfabeto>
+    <simbolo>a</simbolo>
+    <simbolo>b</simbolo>
+  </alfabeto>
+  <estados>
+    <estado nombre="q0" inicial="true" />
+    <estado nombre="q1" aceptacion="true" />
+  </estados>
+  <transiciones>
+    <transicion desde="q0" lee="" hacia="q1" />
+    <transicion desde="q0" lee="a" hacia="q1" />
+    <transicion desde="q0" lee="b" hacia="q0" />
+  </transiciones>
+</automata>

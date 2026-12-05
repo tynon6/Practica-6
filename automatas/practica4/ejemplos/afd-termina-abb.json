@@ -1,0 +1,75 @@
+{
+  "tipo": "AFD",
+  "alfabeto": [
+    "a",
+    "b"
+  ],
+  "estados": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "inicial": "M0",
+  "aceptacion": [
+    "M3"
+  ],
+  "transiciones": [
+    {
+      "desde": "M0",
+      "lee": "a",
+      "hacia": [
+        "M1"
+      ]
+    },
+    {
+      "desde": "M0",
+      "lee": "b",
+      "hacia": [
+        "M0"
+      ]
+    },
+    {
+      "desde": "M1",
+      "lee": "a",
+      "hacia": [
+        "M1"
+      ]
+    },
+    {
+      "desde": "M1",
+      "lee": "b",
+      "hacia": [
+        "M2"
+      ]
+    },
+    {
+      "desde": "M2",
+      "lee": "a",
+      "hacia": [
+        "M1"
+      ]
+    },
+    {
+      "desde": "M2",
+      "lee": "b",
+      "hacia": [
+        "M3"
+      ]
+    },
+    {
+      "desde": "M3",
+      "lee": "a",
+      "hacia": [
+        "M1"
+      ]
+    },
+    {
+      "desde": "M3",
+      "lee": "b",
+      "hacia": [
+        "M0"
+      ]
+    }
+  ]
+}

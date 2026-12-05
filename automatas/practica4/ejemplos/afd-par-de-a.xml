@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<automata tipo="AFD">
+  <alfabeto>
+    <simbolo>a</simbolo>
+    <simbolo>b</simbolo>
+  </alfabeto>
+  <estados>
+    <estado nombre="p" inicial="true" aceptacion="true" />
+    <estado nombre="i" />
+  </estados>
+  <transiciones>
+    <transicion desde="p" lee="a" hacia="i" />
+    <transicion desde="p" lee="b" hacia="p" />
+    <transicion desde="i" lee="a" hacia="p" />
+    <transicion desde="i" lee="b" hacia="i" />
+  </transiciones>
+</automata>
