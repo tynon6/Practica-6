@@ -1,0 +1,16 @@
+# Cadenas para Multiple Brute Force Parse (una por linea).
+# pertenecen
+ab
+aabb
+abab
+aababb
+abaabb
+ababab
+# no pertenecen
+a
+b
+ba
+aab
+abb
+abba
+bbaa

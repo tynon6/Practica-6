@@ -1,0 +1,4 @@
+# Forma Normal de Greibach de la gramatica propia (obtenida a mano).
+S -> aSB | aB | aSBZ | aBZ
+Z -> aSB | aB | aSBZ | aBZ | aSBZZ | aBZZ
+B -> b

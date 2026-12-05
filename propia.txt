@@ -1,0 +1,7 @@
+# Gramatica propia: cadenas de a y b balanceadas (a abre, b cierra).
+# Tiene producciones λ (S -> λ), unitarias (S -> T, T -> S, T -> U)
+# y simbolos inutiles (U no genera cadenas, V no es alcanzable).
+S -> SS | aSb | T | λ
+T -> S | U
+U -> aU
+V -> ab
