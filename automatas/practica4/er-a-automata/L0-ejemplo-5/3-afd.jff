@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>fa</type>
+  <automaton>
+    <state id="0" name="S0">
+      <x>225.5</x>
+      <y>409.5</y>
+      <initial />
+      <final />
+    </state>
+    <state id="1" name="S1">
+      <x>266.7</x>
+      <y>242.4</y>
+    </state>
+    <state id="2" name="S2">
+      <x>380.8</x>
+      <y>113.6</y>
+    </state>
+    <state id="3" name="S3">
+      <x>541.7</x>
+      <y>52.6</y>
+      <final />
+    </state>
+    <state id="4" name="S4">
+      <x>712.5</x>
+      <y>73.4</y>
+    </state>
+    <state id="5" name="S5">
+      <x>854.1</x>
+      <y>171.1</y>
+    </state>
+    <state id="6" name="S6">
+      <x>934.1</x>
+      <y>323.5</y>
+      <final />
+    </state>
+    <state id="7" name="S7">
+      <x>934.1</x>
+      <y>495.5</y>
+    </state>
+    <state id="8" name="S8">
+      <x>854.1</x>
+      <y>647.9</y>
+    </state>
+    <state id="9" name="S9">
+      <x>712.5</x>
+      <y>745.6</y>
+    </state>
+    <state id="10" name="S10">
+      <x>541.7</x>
+      <y>766.4</y>
+      <final />
+    </state>
+    <state id="11" name="S11">
+      <x>380.8</x>
+      <y>705.4</y>
+      <final />
+    </state>
+    <state id="12" name="S12">
+      <x>266.7</x>
+      <y>576.6</y>
+    </state>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>2</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>3</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>5</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>6</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>2</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>7</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>8</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>7</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>8</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>6</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>6</from>
+      <to>2</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>7</from>
+      <to>9</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>7</from>
+      <to>10</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>8</from>
+      <to>11</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>8</from>
+      <to>12</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>7</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>8</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>2</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>11</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>11</from>
+      <to>2</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>12</from>
+      <to>7</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>12</from>
+      <to>8</to>
+      <read>b</read>
+    </transition>
+  </automaton>
+</structure>
