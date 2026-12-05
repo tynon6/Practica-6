@@ -1,0 +1,58 @@
+{
+  "tipo": "pila",
+  "estados": [
+    "0",
+    "1",
+    "2"
+  ],
+  "inicial": "0",
+  "finales": [
+    "2"
+  ],
+  "simbolo_inicial": "X",
+  "criterio": "final",
+  "transiciones": [
+    {
+      "desde": "0",
+      "lee": "a",
+      "saca": "X",
+      "mete": "YX",
+      "hacia": "0"
+    },
+    {
+      "desde": "0",
+      "lee": "a",
+      "saca": "Y",
+      "mete": "YY",
+      "hacia": "0"
+    },
+    {
+      "desde": "0",
+      "lee": "b",
+      "saca": "Y",
+      "mete": "",
+      "hacia": "1"
+    },
+    {
+      "desde": "1",
+      "lee": "b",
+      "saca": "Y",
+      "mete": "",
+      "hacia": "1"
+    },
+    {
+      "desde": "1",
+      "lee": "",
+      "saca": "X",
+      "mete": "X",
+      "hacia": "2"
+    },
+    {
+      "desde": "2",
+      "lee": "",
+      "saca": "X",
+      "mete": "X",
+      "hacia": "0"
+    }
+  ]
+}

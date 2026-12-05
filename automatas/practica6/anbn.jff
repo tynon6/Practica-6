@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>pda</type>
+  <automaton>
+    <state id="0" name="q0">
+      <x>98.0</x>
+      <y>180.0</y>
+      <initial />
+    </state>
+    <state id="1" name="q1">
+      <x>308.0</x>
+      <y>180.0</y>
+    </state>
+    <state id="2" name="q2">
+      <x>518.0</x>
+      <y>180.0</y>
+      <final />
+    </state>
+    <transition>
+      <from>0</from>
+      <to>0</to>
+      <read>a</read>
+      <pop>Z</pop>
+      <push>YZ</push>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>0</to>
+      <read>a</read>
+      <pop>Y</pop>
+      <push>YY</push>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read>b</read>
+      <pop>Y</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>b</read>
+      <pop>Y</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read />
+      <pop>Z</pop>
+      <push>Z</push>
+    </transition>
+  </automaton>
+</structure>
