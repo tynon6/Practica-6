@@ -1,0 +1,19 @@
+# palindromos-par.jff · criterio: estado final
+# cadena (λ = vacia) y resultado esperado en JFLAP
+λ           acepta
+aa          acepta
+bb          acepta
+abba        acepta
+baab        acepta
+aabbaa      acepta
+abaaba      acepta
+bbaabb      acepta
+a           rechaza
+ab          rechaza
+ba          rechaza
+aba         rechaza
+abab        rechaza
+aabb        rechaza
+abbb        rechaza
+baaa        rechaza
+abbaa       rechaza

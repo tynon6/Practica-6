@@ -1,0 +1,17 @@
+# balanceadas.jff · criterio: pila vacia
+# cadena (λ = vacia) y resultado esperado en JFLAP
+λ           acepta
+ab          acepta
+aabb        acepta
+abab        acepta
+aababb      acepta
+abaabb      acepta
+ababab      acepta
+a           rechaza
+b           rechaza
+ba          rechaza
+aab         rechaza
+abb         rechaza
+abba        rechaza
+bbaa        rechaza
+aabbb       rechaza

@@ -1,0 +1,17 @@
+# anbn.jff · criterio: estado final
+# cadena (λ = vacia) y resultado esperado en JFLAP
+ab          acepta
+aabb        acepta
+aaabbb      acepta
+aaaabbbb    acepta
+aaaaabbbbb  acepta
+λ           rechaza
+a           rechaza
+b           rechaza
+ba          rechaza
+aab         rechaza
+abb         rechaza
+abab        rechaza
+aabbb       rechaza
+aaabb       rechaza
+bbaa        rechaza
