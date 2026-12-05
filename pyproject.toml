@@ -1,0 +1,10 @@
+[project]
+name = "software-tc"
+version = "6.0.0"
+description = "Software interactivo de Teoria de la Computacion"
+requires-python = ">=3.11"
+dependencies = ["flet==0.86.5"]
+
+[tool.flet]
+product = "Software TC"
+org = "mx.tc"
